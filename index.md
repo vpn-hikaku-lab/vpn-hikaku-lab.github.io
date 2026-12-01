@@ -123,11 +123,10 @@ VPNは日本の住所や決済手段を作るサービスではありません�
 
 <!-- NEWS_START -->
 #### 2026年12月1日 VPN・プライバシー・サイバーセキュリティニュース
-- **ExpressVPN が Amazon Vega OS 対応端末で利用可能に**：Fire TV Stick 4K Select を含む対応 Fire TV では、Amazon Appstore からアプリを入れ、リモコンで接続先を選択できます。[公式発表](https://www.expressvpn.com/blog/expressvpn-amazon-vega-os/)
-- **Vega OS では一部 DNS クエリが VPN トンネル外に出る場合あり**：ExpressVPN は OS 側の挙動であり VPN アプリ全般に影響すると説明しています。暗号化された通信は影響を受けませんが、利用者は制限を把握しておく必要があります。[公式サポート情報](https://www.expressvpn.com/support/troubleshooting/dns-queries-vega-os/)
-- **Proton VPN が新しいクライアント側プロトコル基盤をベータ公開**：Proton Protocols は Windows、Android、iOS/iPadOS、Linux のベータ版で試せ、安定性・検閲耐性・クロスプラットフォーム開発の改善を目指します。[公式発表](https://protonvpn.com/blog/introducing-proton-protocols)
-- **ExpressVPN が 2026 年上半期の透明性レポートを公開**：同社によると VPN アクティビティや接続ログが開示された要請はゼロで、バグ報奨金制度では 392 件の提出中 42 件の固有報告が有効と判定されました。[公式レポート](https://www.expressvpn.com/blog/transparency-report-h1-2026/)
-- **Mullvad Android 2026.9-beta1 に条件付きマルチホップを追加**：インタラクティブなサーバーマップ、設定に応じた自動 multihop、検索改善が含まれます。現時点では安定版ではありません。[公式変更履歴](https://github.com/mullvad/mullvadvpn-app/blob/main/android/CHANGELOG.md)
+- **国内の10月のフィッシング報告は116,580件**：フィッシング対策協議会の11月20日公表資料によると、前月より21,919件増えました。国税庁を装う報告が増えているため、納付や還付を知らせるメールは本文のリンクから手続きせず、公式サイトを開いて確認してください。[月次報告](https://www.antiphishing.jp/report/monthly/202610.html)
+- **国内のフィッシング啓発キャンペーンは12月16日まで**：日本クレジットカード協会が主導し、フィッシング対策協議会など官民15団体が参加。カード情報を狙う詐欺への注意点を案内しています。[協議会のお知らせ](https://www.antiphishing.jp/news/info/20261118.html)
+- **Firefox 161でサイトごとのVPN設定が可能に**：提供地域のデスクトップ版では、サイト単位で内蔵VPNのオン・オフを指定できます。対象はFirefox内の通信で、日本での提供開始を示す発表ではありません。[Mozilla公式発表](https://blog.mozilla.org/en/firefox/firefox-161-updates/)
+- **対応するFire TVでExpressVPNを利用可能に**：Fire TV Stick 4K SelectなどのVega OS対応端末はAmazon Appstoreから導入できます。ただし、Vega OSでは一部のDNSクエリがトンネルの外に出る場合があります。[提供案内](https://www.expressvpn.com/blog/expressvpn-amazon-vega-os/) · [DNSに関する注意事項](https://www.expressvpn.com/support/troubleshooting/dns-queries-vega-os/)
 <!-- NEWS_END -->
 
 ## 日本向け実用ガイド
