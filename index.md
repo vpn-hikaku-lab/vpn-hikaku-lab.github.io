@@ -806,6 +806,14 @@ VPNで起きやすいトラブルと、一般的な確認手順をまとめま�
 <img src="./image/strong/3.PNG" alt="StrongVPN サーバー選択" width="1000"/>
 
 ### ExpressVPN インストール手順
+
+<!-- YOUTUBE_TUTORIAL_JA_EXPRESSVPN_START -->
+<div style="position:relative;width:100%;padding-top:56.25%;margin:1rem 0;">
+  <iframe src="https://www.youtube-nocookie.com/embed/LLIXzyZwrHc" title="Windows で ExpressVPN を設定する方法" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;inset:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+<p><a href="https://youtu.be/LLIXzyZwrHc">YouTube で見る: Windows で ExpressVPN を設定する方法</a></p>
+<!-- YOUTUBE_TUTORIAL_JA_EXPRESSVPN_END -->
+
 アプリの案内と端末別サポートへ追加料金を払う候補です。自分のOSで必要な機能があるか確認します。
 
 #### Step 1: 購入＆アクティベーションコード取得
@@ -828,6 +836,14 @@ MacはIKEv2設定許可ポップアップ出るのでOK。
 <img src="./image/exp/7.PNG" alt="ExpressVPN 接続完了" width="1000"/>
 
 ### Surfshark インストール手順
+
+<!-- YOUTUBE_TUTORIAL_JA_SURFSHARK_START -->
+<div style="position:relative;width:100%;padding-top:56.25%;margin:1rem 0;">
+  <iframe src="https://www.youtube-nocookie.com/embed/LsSpYCsrBvw" title="Windows で Surfshark を設定する方法" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;inset:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+<p><a href="https://youtu.be/LsSpYCsrBvw">YouTube で見る: Windows で Surfshark を設定する方法</a></p>
+<!-- YOUTUBE_TUTORIAL_JA_SURFSHARK_END -->
+
 同時接続無制限を実際に使う家庭向けの候補です。端末ごとの対応機能は公式一覧で確認します。
 
 #### Step 1: ダウンロード＆インストール
@@ -845,6 +861,14 @@ MacはIKEv2設定許可ポップアップ出るのでOK。
 <img src="./image/surfshark/7.png" alt="Surfshark 接続完了" width="1000"/>
 
 ### FlowVPN インストール手順
+
+<!-- YOUTUBE_TUTORIAL_JA_FLOWVPN_START -->
+<div style="position:relative;width:100%;padding-top:56.25%;margin:1rem 0;">
+  <iframe src="https://www.youtube-nocookie.com/embed/Uu3ClSnwLf8" title="Windows で FlowVPN を設定する方法" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;inset:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+<p><a href="https://youtu.be/Uu3ClSnwLf8">YouTube で見る: Windows で FlowVPN を設定する方法</a></p>
+<!-- YOUTUBE_TUTORIAL_JA_FLOWVPN_END -->
+
 短期トライアルで確認できます。開始前に、画面へ表示される正確な期間、試用後の請求額、解約期限を確認してください。
 
 #### Step 1: ダウンロード
